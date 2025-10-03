@@ -1,0 +1,9 @@
+/* index.css or App.css */
+body {
+  font-family: "Roboto Condensed", sans-serif;
+  font-weight: 300;
+  margin: 0;
+  padding: 0;
+  background-color: #fdf6e3; /* Optional: Luxury Build background */
+  color: #1c1c1c; /* Optional: Luxury Build text color */
+}

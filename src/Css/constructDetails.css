@@ -1,0 +1,145 @@
+.details-section {
+  padding: 80px 0;
+  background-color: #f8f9fa;
+  font-family: "Roboto Condensed", sans-serif;
+}
+
+.details-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.details-layout {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+/* Sidebar */
+.details-sidebar {
+  flex: 0 0 250px;
+}
+
+.sidebar-card {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar-card h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.sidebar-card ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.sidebar-card ul li {
+  margin-bottom: 12px;
+}
+
+.sidebar-card ul li a {
+  text-decoration: none;
+  color: #0a66c2;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.sidebar-card ul li a:hover {
+  color: #084a8c;
+  text-decoration: underline;
+}
+
+/* Main Content */
+.details-content {
+  flex: 1;
+}
+
+.details-image img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.details-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #1c1c1c;
+  margin: 30px 0 20px;
+}
+
+.details-description p {
+  font-size: 1.3rem;
+  line-height: 1.7;
+  color: #000000;
+  margin-bottom: 20px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .details-layout {
+    flex-direction: column;
+  }
+
+  .details-sidebar,
+  .details-content {
+    width: 100%;
+  }
+}
+
+.premium-card {
+  background: linear-gradient(to bottom right, #ffffff, #fdf6e3);
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  border: 1px solid #eee;
+  transition: box-shadow 0.3s ease;
+}
+
+.premium-card:hover {
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+}
+
+.premium-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #1c1c1c;
+  border-bottom: 2px solid #fbbf24;
+  padding-bottom: 8px;
+}
+
+.premium-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.premium-list li {
+  margin-bottom: 14px;
+}
+
+.premium-list a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  font-weight: 500;
+  color: #0a66c2;
+  transition: color 0.3s ease;
+}
+
+.premium-list a:hover {
+  color: #084a8c;
+}
+
+.premium-icon {
+  margin-right: 10px;
+  font-size: 1rem;
+  color: #fbbf24;
+}

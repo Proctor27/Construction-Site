@@ -1,0 +1,19 @@
+@import "navbar.css";
+@import "hero.css";
+@import "aboutUS.css";
+@import "services.css";
+@import "choose.css";
+@import "project.css";
+@import "testimonial.css";
+@import "blog.css";
+@import "footer.css";
+@import "body.css";
+@import "aboutHero.css";
+@import "team.css";
+@import "contact.css";
+@import "constructDetails.css";
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap");
+
+body {
+  background-color: whitesmoke;
+}

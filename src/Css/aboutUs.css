@@ -1,0 +1,88 @@
+/* Section Styling */
+.section-2 {
+  padding: 80px 0;
+  background-color: #fdf6e3;
+  font-family: "Roboto Condensed", sans-serif;
+}
+
+/* Container Layout */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* Row Flex Layout */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Columns */
+.col-left,
+.col-right {
+  flex: 1 1 48%;
+}
+
+/* Image Styling */
+.about-img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+  object-fit: cover;
+}
+
+/* Section Label */
+.section-label {
+  display: inline-block;
+  font-size: 2rem;
+  font-weight: 600;
+  color: #fbbf24;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+/* Heading */
+.col-right h2 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Paragraphs */
+.col-right p {
+  font-size: 1.4rem;
+  line-height: 1.8;
+  color: #1a1a1a;
+  margin-bottom: 20px;
+}
+
+/* Responsive Layout */
+@media (max-width: 768px) {
+  .row {
+    flex-direction: column;
+  }
+
+  .col-left,
+  .col-right {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  .col-right h2 {
+    font-size: 2rem;
+  }
+
+  .col-right p {
+    font-size: 1.1rem;
+  }
+}

@@ -1,0 +1,82 @@
+.footer {
+  background-color: #1c1c1c;
+  color: #fdf6e3;
+  font-family: "Roboto Condensed", sans-serif;
+  font-weight: 300;
+  padding: 60px 0 30px;
+}
+
+.footer-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 60px;
+}
+
+.footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.footer-column {
+  flex: 1 1 22%;
+  min-width: 220px;
+}
+
+.footer-column h3 {
+  font-size: 1.2rem;
+  color: #d4af37;
+  margin-bottom: 1rem;
+}
+
+.footer-column p {
+  font-size: 0.95rem;
+  color: #a9a9a9;
+  line-height: 1.6;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-column ul li a {
+  color: #fdf6e3;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+  color: #d4af37;
+}
+
+hr {
+  border-color: #a9a9a9;
+  margin-top: 40px;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #a9a9a9;
+  padding-top: 20px;
+}
+/* Footer Entrance Animation */
+.animated-footer {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeUp 1.2s ease-out forwards;
+  animation-delay: 0.5s;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
